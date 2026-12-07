@@ -1,18 +1,29 @@
-<!-- Banner Header dengan Alt Text untuk SEO -->
+<!-- Banner Header SVG Murni (Dijamin Muncul & Tidak Bergantung Server Eksternal) -->
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161b22,100:1f6feb&height=160&section=header&text=Muhammad%20Rezeki&fontSize=38&fontColor=ffffff&fontAlignY=42&desc=Software%20Developer%20%E2%80%A2%20Web%20%26%20Application%20Engineer&descSize=16&descAlignY=66&descColor=c9d1d9"
-    alt="Muhammad Rezeki - Software Developer and Web Application Engineer GitHub Profile Banner"
-    width="100%"
-  />
+  <svg width="100%" height="150" viewBox="0 0 900 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Muhammad Rezeki - Software Developer and Web Application Engineer">
+    <defs>
+      <linearGradient id="bannerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#0d1117" />
+        <stop offset="55%" stop-color="#161b22" />
+        <stop offset="100%" stop-color="#1f6feb" />
+      </linearGradient>
+    </defs>
+    <rect width="900" height="150" rx="10" fill="url(#bannerGrad)" stroke="#30363d" stroke-width="1.5" />
+    <text x="450" y="64" fill="#ffffff" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">
+      Muhammad Rezeki
+    </text>
+    <text x="450" y="102" fill="#c9d1d9" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">
+      Software Developer • TypeScript, JavaScript, PHP &amp; Java
+    </text>
+  </svg>
 </p>
 
 <!-- Heading Semantik H1 (Kunci Utama SEO Google & GitHub) -->
 <h1 align="center">Hi, I'm Muhammad Rezeki 👋</h1>
 
 <p align="center">
-  <strong>Software Developer</strong> focused on building clean, reliable, and scalable applications with <strong>Java, JavaScript, and modern web technologies</strong>.<br />
-  Passionate about problem-solving, structured code, and shipping practical solutions.
+  <strong>Software Developer</strong> focused on building clean, functional applications and data/automation tools across <strong>TypeScript, JavaScript, PHP, and Java</strong>.<br />
+  Focused on practical problem-solving, structured code, and continuous improvement.
 </p>
 
 <!-- Call-to-Action & Social Proof Links -->
@@ -20,8 +31,8 @@
   <a href="https://github.com/MuhammadRezeki1" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-MuhammadRezeki1-181717?style=for-the-badge&logo=github&logoColor=white" alt="MuhammadRezeki1 GitHub Profile" />
   </a>
-  <a href="https://linkedin.com/in/USERNAME_LINKEDIN_ANDA" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Muhammad Rezeki LinkedIn Profile" />
+  <a href="https://www.linkedin.com/feed/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Muhammad Rezeki LinkedIn" />
   </a>
   <a href="mailto:emailanda@domain.com">
     <img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Muhammad Rezeki via Email" />
@@ -32,49 +43,40 @@
 
 ## About Me
 
-I am a **Software Developer** based in Indonesia who enjoys turning ideas and requirements into structured, maintainable code. I continuously sharpen my fundamentals in programming logic, application development, and modern software workflows.
+I am a **Software Developer** based in Indonesia who builds web applications, automation/scraping utilities, and structured software projects. I enjoy turning ideas and workflows into working code while steadily expanding my stack.
 
-- **Current Focus:** Building clean applications and improving code architecture across **Java & JavaScript**.
-- **Continuous Learning:** Exploring backend engineering, APIs, databases, and software best practices.
-- **Open For:** Junior/entry-level software roles, internships, freelance builds, and collaborative projects.
+- **Current Focus:** Developing web and TypeScript/JavaScript/PHP projects and refining code quality.
+- **Continuous Learning:** Application architecture, automation & data processing, and modern web engineering.
+- **Open For:** Junior/entry-level software roles, internships, freelance projects, and collaborations.
 
 ---
 
 ## Featured Projects
 
-| Project | Summary & Value | Tech Stack | Links |
+| Project | Overview | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[Simple Calculator](https://github.com/MuhammadRezeki1/kalkulator-sederhana)** | Interactive calculator application built to practice clean logic and structured UI handling. | Java | [Repository](https://github.com/MuhammadRezeki1/kalkulator-sederhana) |
-| **[Quiz Application](https://github.com/MuhammadRezeki1/MuhammadRezekiQuiz1)** | Quiz program designed for interactive question flow and score logic practice. | Java | [Repository](https://github.com/MuhammadRezeki1/MuhammadRezekiQuiz1) |
-| **[Lyric Senrai](https://github.com/MuhammadRezeki1/lyricsenrai)** | Web/JavaScript project exploring interactive display and client-side functionality. | JavaScript | [Repository](https://github.com/MuhammadRezeki1/lyricsenrai) |
+| **[Concordia](https://github.com/MuhammadRezeki1/Concordia)** | Application built with TypeScript featuring structured modules and active development. | TypeScript | [Repository](https://github.com/MuhammadRezeki1/Concordia) |
+| **[Vestigium](https://github.com/MuhammadRezeki1/Vestigium)** | TypeScript project focused on clean implementation and maintainable code structure. | TypeScript | [Repository](https://github.com/MuhammadRezeki1/Vestigium) |
+| **[Scraping_medsos](https://github.com/MuhammadRezeki1/Scraping_medsos)** | Social media data collection/scraping utility designed to automate data extraction. | Web / Automation | [Repository](https://github.com/MuhammadRezeki1/Scraping_medsos) |
+| **[Dermavera](https://github.com/MuhammadRezeki1/Dermavera)** | PHP-based web project focused on server-side functionality and practical workflows. | PHP | [Repository](https://github.com/MuhammadRezeki1/Dermavera) |
+| **[fb_scraper](https://github.com/MuhammadRezeki1/fb_scraper)** | Data scraping tool built to automate collection workflows efficiently. | Web / Automation | [Repository](https://github.com/MuhammadRezeki1/fb_scraper) |
+
+*(Catatan: `motion-ai` bersifat Private di GitHub Anda, jadi tidak dimasukkan ke daftar link publik.)*
 
 ---
 
 ## Tech Stack & Core Skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,js,html,css,git,github,vscode&perline=7" alt="Java, JavaScript, HTML5, CSS3, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=ts,js,php,java,html,css,git,github,vscode&perline=9" alt="TypeScript, JavaScript, PHP, Java, HTML5, CSS3, Git, GitHub, VS Code" />
 </p>
 
-- **Languages:** Java, JavaScript, HTML5, CSS3
-- **Tools & Workflow:** Git, GitHub, VS Code
+- **Languages:** TypeScript, JavaScript, PHP, Java, HTML5, CSS3
+- **Tools & Workflow:** Git, GitHub, VS Code, Automation & Scraping
 
 ---
 
-## GitHub Analytics
-
-<p align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=MuhammadRezeki1&show_icons=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d&hide_rank=false"
-    alt="MuhammadRezeki1 GitHub Statistics"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadRezeki1&layout=compact&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d"
-    alt="MuhammadRezeki1 Most Used Programming Languages"
-  />
-</p>
+## GitHub Streak
 
 <p align="center">
   <img
@@ -87,9 +89,17 @@ I am a **Software Developer** based in Indonesia who enjoys turning ideas and re
 
 ## Let's Connect
 
-Want to collaborate, discuss a project, or share opportunities? Feel free to reach out via **[Email](mailto:emailanda@domain.com)** or connect on **[LinkedIn](https://linkedin.com/in/USERNAME_LINKEDIN_ANDA)**.
+Want to collaborate, discuss a project, or share opportunities? Reach out via **[Email](mailto:emailanda@domain.com)** or connect on **[LinkedIn](https://www.linkedin.com/feed/)**.
 
-<!-- Footer Wave Halus -->
+<!-- Footer Wave SVG Murni -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=90&section=footer" width="100%" alt="" />
+  <svg width="100%" height="70" viewBox="0 0 900 70" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer Divider">
+    <defs>
+      <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#1f6feb" />
+        <stop offset="100%" stop-color="#0d1117" />
+      </linearGradient>
+    </defs>
+    <path d="M0,25 Q225,65 450,25 T900,25 L900,70 L0,70 Z" fill="url(#footGrad)" />
+  </svg>
 </p>
