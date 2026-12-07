@@ -19,7 +19,7 @@
 </p>
 
 <!-- Heading Semantik H1 (Kunci Utama SEO Google & GitHub) -->
-<h1 align="center">Hi, I'm Muhammad Rezeki</h1>
+<h1 align="center">Hi, I'm Muhammad Rezeki 👋</h1>
 
 <p align="center">
   <strong>Software Developer</strong> focused on building clean, functional applications and data/automation tools across <strong>TypeScript, JavaScript, PHP, and Java</strong>.<br />
@@ -63,14 +63,16 @@ I am a **Software Developer** based in Indonesia who builds web applications, au
 
 ---
 
-## Tech Stack & Core Skills
+<h2 align="center">Tech Stack & Core Skills</h2>
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,php,java,html,css,git,github,vscode&perline=9" alt="TypeScript, JavaScript, PHP, Java, HTML5, CSS3, Git, GitHub, VS Code" />
 </p>
 
-- **Languages:** TypeScript, JavaScript, PHP, Java, HTML5, CSS3
-- **Tools & Workflow:** Git, GitHub, VS Code, Automation & Scraping
+<p align="center">
+  <strong>Languages:</strong> TypeScript, JavaScript, PHP, Java, HTML5, CSS3<br />
+  <strong>Tools &amp; Workflow:</strong> Git, GitHub, VS Code, Automation &amp; Scraping
+</p>
 
 ---
 
