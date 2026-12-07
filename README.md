@@ -19,7 +19,7 @@
 </p>
 
 <!-- Heading Semantik H1 (Kunci Utama SEO Google & GitHub) -->
-<h1 align="center">Hi, I'm Muhammad Rezeki 👋</h1>
+<h1 align="center">Hi, I'm Muhammad Rezeki</h1>
 
 <p align="center">
   <strong>Software Developer</strong> focused on building clean, functional applications and data/automation tools across <strong>TypeScript, JavaScript, PHP, and Java</strong>.<br />
