@@ -61,8 +61,6 @@ I am a **Software Developer** based in Indonesia who builds web applications, au
 | **[Dermavera](https://github.com/MuhammadRezeki1/Dermavera)** | PHP-based web project focused on server-side functionality and practical workflows. | PHP | [Repository](https://github.com/MuhammadRezeki1/Dermavera) |
 | **[fb_scraper](https://github.com/MuhammadRezeki1/fb_scraper)** | Data scraping tool built to automate collection workflows efficiently. | Web / Automation | [Repository](https://github.com/MuhammadRezeki1/fb_scraper) |
 
-*(Catatan: `motion-ai` bersifat Private di GitHub Anda, jadi tidak dimasukkan ke daftar link publik.)*
-
 ---
 
 ## Tech Stack & Core Skills
