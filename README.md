@@ -34,7 +34,7 @@
   <a href="https://www.linkedin.com/feed/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Muhammad Rezeki LinkedIn" />
   </a>
-  <a href="mailto:emailanda@domain.com">
+  <a href="mailto:mrezeki745@gmail.com">
     <img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Muhammad Rezeki via Email" />
   </a>
 </p>
@@ -89,7 +89,7 @@ I am a **Software Developer** based in Indonesia who builds web applications, au
 
 ## Let's Connect
 
-Want to collaborate, discuss a project, or share opportunities? Reach out via **[Email](mailto:emailanda@domain.com)** or connect on **[LinkedIn](https://www.linkedin.com/feed/)**.
+Want to collaborate, discuss a project, or share opportunities? Reach out via **[Email](mailto:mrezeki745@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/feed/)**.
 
 <!-- Footer Wave SVG Murni -->
 <p align="center">
